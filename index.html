@@ -5,7 +5,26 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Receipt Maker</title>
 </head>
+
 <body>
-    <h1>Input info here</h1>
+    <h1>Information here</h1>
+    <form>
+        <div>
+            <label for="date">Date</label>
+            <input id="date" type="date">
+        </div>
+        <div>
+            <label for="customer-name">Received from</label>
+            <input id="customer-name" type="text">
+        </div>
+        <div>
+            <label for="address">Address</label>
+            <textarea id="address" rows="3"></textarea>
+        </div>
+        <div>
+            <label for="phone-number">Contact Number</label>
+            <input id="phone-number" type="tel" maxlength="11" placeholder="09123456789">
+        </div>
+    </form>
 </body>
 </html>
